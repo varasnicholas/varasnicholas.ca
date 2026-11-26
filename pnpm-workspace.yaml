@@ -1,0 +1,4 @@
+# Single-package repo. Listing the root explicitly keeps older pnpm versions (such as the one on
+# Cloudflare's build image) from failing with "packages field missing or empty".
+packages:
+  - .
