@@ -16,7 +16,7 @@ export const ventures: Venture[] = [
   {
     name: 'Moduleaf',
     role: 'Co-Founder, President & CEO',
-    url: 'https://moduleaf.com/',
+    url: 'https://moduleaf.ca/',
     kicker: 'Canadian R&D · Agriculture & Automation',
     headline: 'Growing the future of autonomous farming',
     description:

@@ -154,7 +154,7 @@ export const projects: Project[] = [
       { type: 'image', src: '/design/moduleaf-hoodie.webp', alt: 'Hoodie with the Moduleaf logo on the chest', caption: 'Mockup: hoodie.' },
       { type: 'image', src: '/design/moduleaf-polo.webp', alt: 'Green polo with the embroidered Moduleaf logo', caption: 'Mockup: embroidered polo.' },
     ],
-    links: [{ label: 'moduleaf.com', href: 'https://moduleaf.com/' }],
+    links: [{ label: 'moduleaf.ca', href: 'https://moduleaf.ca/' }],
   },
   {
     slug: 'apex-brand',
