@@ -27,12 +27,21 @@ export function Timeline() {
                 The résumé, <span className="text-gradient">in motion.</span>
               </>
             }
-            lead="Founder, engineer, product owner. Work, ventures, education and community, newest first, with my full skill set and certifications."
+            lead="Founder, engineer, product owner. Work, ventures, education and community, newest first, with my full skill set and certifications. Download the two-page résumé, or the full CV with every role, project and skill in detail."
           />
-          {site.resumeUrl && (
-            <a href={site.resumeUrl} download onClick={() => track('resume_downloaded')} className={buttonVariants({ variant: 'outline', className: '-mt-3 md:-mt-7' })}>
-              <Download /> Download résumé
-            </a>
+          {(site.resumeUrl || site.cvUrl) && (
+            <div className="-mt-3 flex flex-wrap gap-2 md:-mt-7">
+              {site.resumeUrl && (
+                <a href={site.resumeUrl} download onClick={() => track('resume_downloaded', { version: 'resume' })} className={buttonVariants({ variant: 'outline' })}>
+                  <Download /> Résumé
+                </a>
+              )}
+              {site.cvUrl && (
+                <a href={site.cvUrl} download onClick={() => track('resume_downloaded', { version: 'full_cv' })} className={buttonVariants({ variant: 'outline' })}>
+                  <Download /> Full CV
+                </a>
+              )}
+            </div>
           )}
           <SkillsCard />
           <CertificationsCard />

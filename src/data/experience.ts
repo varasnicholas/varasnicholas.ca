@@ -15,16 +15,17 @@ export const experience: Role[] = [
     title: 'Technical Product Owner',
     org: 'Ontario Power Generation',
     summary:
-      'Leads product ownership for enterprise software platforms across the full delivery lifecycle: defining requirements, managing the backlog, and coordinating cross-functional engineering teams.',
-    highlights: ['Product ownership', 'Backlog & roadmap', 'UI/UX design', 'Agile delivery'],
+      'Owns enterprise software products for the Advanced Products & Experience team, from discovery with engineering users to delivery. Prototypes new pages live in meetings with a custom Base UI component library and sandbox app builder, and designs the UI/UX for Nia, the team’s AI assistant.',
+    highlights: ['Product ownership', 'Live prototyping', 'UI/UX design', 'SSO & SCIM (Entra ID)', 'Agile delivery'],
   },
   {
     type: 'Venture',
     period: 'Jun 2026 - Present',
     title: 'Co-Founder, President & CEO',
     org: 'Makerleaf',
-    summary: 'Building a platform that connects local makers with customers who need things made.',
-    highlights: ['Product vision', 'Marketplace design & development', 'Brand identity'],
+    summary:
+      'Building a marketplace that connects people who need things made with trusted local makers: a full-stack TypeScript platform with web and mobile apps, Stripe Connect payments held until fulfillment, and a transparent quoting engine.',
+    highlights: ['Product vision', 'Full-stack development', 'Payments', 'Pricing model', 'Brand identity'],
   },
   {
     type: 'Venture',
@@ -32,8 +33,8 @@ export const experience: Role[] = [
     title: 'Co-Founder, President & CEO',
     org: 'Moduleaf Technologies Inc.',
     summary:
-      'Leads the company’s strategic vision, oversees product development and manages key projects. Directs the design of robotics while managing stakeholder relationships and business operations.',
-    highlights: ['Autonomous farming robotics', 'Control systems', 'Product development', 'Business operations'],
+      'Leads strategy and product development, and the mechanical design of an autonomous, modular agricultural robot in SolidWorks. Secured R&D commitments of $10K to $1M, and is building a custom all-in-one ERP suite.',
+    highlights: ['Autonomous farming robotics', 'Mechanical design', 'ERP platform', 'R&D partnerships', 'Business operations'],
   },
   {
     type: 'Work',
@@ -41,8 +42,8 @@ export const experience: Role[] = [
     title: 'Assistant Technical Engineer / Officer',
     org: 'Ontario Power Generation',
     summary:
-      'Systems engineering for complex nuclear systems - monitoring, documentation and troubleshooting - while designing and leading the development of enterprise software platforms.',
-    highlights: ['Systems engineering', 'Full-stack development', 'Nexus platform', 'Cross-functional collaboration'],
+      'Designed and built Nexus, which brings data from many systems into one dashboard for 250-500 engineers and saves over $5.8 million a year, alongside systems engineering for complex nuclear systems: monitoring, documentation and troubleshooting.',
+    highlights: ['Nexus platform', 'Full-stack development', 'Systems engineering', 'Cross-functional collaboration'],
   },
   {
     type: 'Education',

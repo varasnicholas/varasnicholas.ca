@@ -34,6 +34,8 @@ export const site = {
   ],
   /** Web copy of the résumé, without phone number or email. */
   resumeUrl: '/Nicholas_Varas_Resume.pdf' as string | null,
+  /** Web copy of the full CV: every role, project, skill and certification in detail. */
+  cvUrl: '/Nicholas_Varas_CV.pdf' as string | null,
   /** Headline numbers under the hero. */
   stats: [
     { value: 2, suffix: '', label: 'Companies co-founded' },

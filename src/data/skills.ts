@@ -56,7 +56,7 @@ export const skillGroups: SkillGroup[] = [
   {
     label: 'Software & tools',
     sections: [
-      { name: 'CAD & 3D', items: ['SolidWorks', 'AutoCAD', 'Siemens NX', 'Blender'] },
+      { name: 'CAD & 3D', items: ['SolidWorks', 'Siemens NX', 'CATIA', 'Onshape', 'AutoCAD', 'Blender'] },
       {
         name: 'Design, audio & video',
         items: ['Adobe After Effects', 'Adobe Illustrator', 'Adobe Photoshop', 'Adobe Premiere Pro', 'Figma', 'Filmora X', 'FL Studio', 'Audacity'],
@@ -68,16 +68,18 @@ export const skillGroups: SkillGroup[] = [
           'Power Automate', 'Power Apps', 'Azure', 'Azure DevOps', 'MS Project',
         ],
       },
-      { name: 'Observability', items: ['Dynatrace', 'Azure Monitor'] },
+      { name: 'Observability & analytics', items: ['PostHog', 'Dynatrace', 'Azure Monitor', 'Power BI'] },
+      { name: 'AI', items: ['Claude Code', 'AI-assisted development'] },
       { name: 'PLC', items: ['Mitsubishi GX Works', 'Mitsubishi GT Designer'] },
     ],
   },
   {
     label: 'Programming',
     sections: [
-      { name: 'Languages', items: ['TypeScript', 'JavaScript', 'Python', 'Java', 'C', 'C++', 'C#', 'Rust', 'SQL', 'HTML'] },
-      { name: 'Frameworks', items: ['React', 'Angular', '.NET', 'Vite', 'REST APIs'] },
-      { name: 'Data & tooling', items: ['PostgreSQL', 'SQL Server', 'SQLite', 'Git', 'GitHub'] },
+      { name: 'Languages', items: ['TypeScript', 'JavaScript', 'Python', 'Java', 'C', 'C++', 'C#', 'Rust', 'SQL', 'HTML', 'CSS', 'Bash'] },
+      { name: 'Frontend', items: ['React', 'Next.js', 'Angular', 'Vite', 'Expo (React Native)', 'Material UI', 'Base UI', 'shadcn/ui', 'Tailwind CSS', 'Three.js', 'Motion', 'Remotion'] },
+      { name: 'Backend & data', items: ['Node.js', 'Express', '.NET', 'REST APIs', 'Webhooks', 'PostgreSQL', 'SQL Server', 'SQLite', 'Drizzle ORM', 'Redis', 'Stripe'] },
+      { name: 'Infrastructure & identity', items: ['Docker', 'Kubernetes', 'Azure', 'Cloudflare Workers', 'Proxmox', 'Linux', 'WireGuard', 'Entra ID (SSO, SCIM)', 'Git', 'GitHub'] },
     ],
   },
   {
